@@ -1,0 +1,13 @@
+{
+  "agents": {
+    "defaults": {
+      "contextPruning": {
+        "mode": "cache-ttl",
+        "ttl": "4h",
+        "keepLastAssistants": 5,
+        "softTrimRatio": 0.75,
+        "hardClearRatio": 0.9
+      }
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "gateway": {
+    "rateLimit": {
+      "enabled": true,
+      "requests": 50,
+      "window": 60000,
+      "queueOverflow": "drop"
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "messages": {
+    "inbound": {
+      "debounceMs": 3000,
+      "byChannel": {
+        "whatsapp": 3000
+      }
+    }
+  }
+}

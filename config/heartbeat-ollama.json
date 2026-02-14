@@ -1,0 +1,9 @@
+{
+  "agents": {
+    "defaults": {
+      "heartbeat": {
+        "model": "ollama/llama3.2:3b"
+      }
+    }
+  }
+}

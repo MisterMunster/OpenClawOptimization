@@ -1,0 +1,28 @@
+{
+  "agents": {
+    "defaults": {
+      "model": {
+        "primary": "anthropic/claude-haiku-4-5"
+      },
+      "contextTokens": 50000,
+      "contextPruning": {
+        "mode": "cache-ttl",
+        "ttl": "4h",
+        "keepLastAssistants": 5,
+        "softTrimRatio": 0.75,
+        "hardClearRatio": 0.9
+      },
+      "heartbeat": {
+        "model": "ollama/llama3.2:3b"
+      }
+    }
+  },
+  "messages": {
+    "inbound": {
+      "debounceMs": 3000,
+      "byChannel": {
+        "whatsapp": 3000
+      }
+    }
+  }
+}
